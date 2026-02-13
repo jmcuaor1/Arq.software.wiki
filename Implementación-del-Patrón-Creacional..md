@@ -2,9 +2,6 @@
 <img width="2095" height="850" alt="image" src="https://github.com/user-attachments/assets/f2f8a032-0dcc-47ef-9eff-febb547e13c6" />
 
 4.
-Aquí lo tienes en **formato Markdown**, usando encabezados `##` como pediste.
-
----
 
 ## Módulo: Publicación de Anuncios (Marketplace)
 
@@ -16,9 +13,7 @@ La creación de publicaciones (productos y servicios) implicaba:
 * Construir objetos de dominio consistentes.
 * Ejecutar acciones externas (notificaciones).
 
-Estas responsabilidades tienden a quedar mezcladas en la capa de interfaz o en clases con demasiadas responsabilidades, generando alto acoplamiento y baja mantenibilidad.
-
----
+Estas responsabilidades tienden a quedar mezcladas en la capa de interfaz o en clases con demasiadas responsabilidades, generando alto acoplamiento y baja mantenibilidad
 
 ## Solución Arquitectónica
 
@@ -35,7 +30,6 @@ Responsabilidades:
 
 El Service Layer concentra el flujo del caso de uso sin depender del framework.
 
----
 
 ## Builder
 
@@ -52,7 +46,7 @@ Reglas aplicadas:
 
 Esto evita crear objetos en estados inválidos y separa la lógica de construcción de la lógica de orquestación.
 
----
+
 
 ## Factory
 
@@ -97,11 +91,3 @@ def publicar_producto(self, cmd):
     return producto
 ```
 
----
-
-## Beneficios del diseño
-
-* Bajo acoplamiento: la interfaz no contiene lógica de negocio.
-* Independencia de framework: el dominio y el Service Layer no dependen de Django.
-* Testabilidad: los servicios y builders pueden probarse sin infraestructura real.
-* Escalabilidad: facilita aplicar el Strangler Pattern para futuras migraciones.
