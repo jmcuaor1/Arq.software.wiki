@@ -1,12 +1,12 @@
 Enlace del diagrama de secuencia: 
 https://www.figma.com/board/nqhaIFpv9sLSxhn27T5D0L/VecinoMarket---Registro-de-Consulta--Factory-Visible-?node-id=0-1&t=OgtBV0D9w1TTnB07-1
-Igualmente, adjuntamos fotos
 
-***Explicación*** 
+
+**Explicación**
 
 Diagrama de Secuencia – Registro de Consulta
 
-Componentes involucrados
+**Componentes involucrados**
 
 El proceso involucra los siguientes componentes del sistema:
 
