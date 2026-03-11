@@ -1,0 +1,1 @@
+Escalabilidad con API Gateway
