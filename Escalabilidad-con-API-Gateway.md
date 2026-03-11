@@ -5,7 +5,7 @@ La arquitectura que implementamos no solo promueve la calidad y escalabilidad de
 
 ### ¿Cómo se integra en nuestra arquitectura?
 
-Se integra con nuestra aplicación en Django, con sus controladores delgados y servicios sin estado.
+Se integra con nuestra aplicación en Django, con sus controladores y servicios sin estado.
 
 1.  **Delegación de Responsabilidades Transversales:**
     - **Autenticación y Autorización:** En lugar de que Django gestione la validación de tokens JWT en cada petición, el API Gateway puede hacerlo. Si el token es inválido, la petición ni siquiera llega a nuestra aplicación. Si es válido, el Gateway puede inyectar la información del usuario en las cabeceras de la petición.
