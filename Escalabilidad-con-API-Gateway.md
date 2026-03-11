@@ -24,4 +24,4 @@ Se integra con nuestra aplicación en Django, con sus controladores delgados y s
         2.  Este microservicio expone su propia API (ej. en `consultas.vecindomarket.com`).
         3.  Se reconfigura el API Gateway: ahora, todas las peticiones a la ruta `/api/consultas/*` ya no se dirigen a la aplicación monolítica de Django, sino al nuevo microservicio de consultas.
         4.  El resto de las rutas (`/api/productos/*`, `/api/usuarios/*`) siguen siendo atendidas por el monolito original.
-    - Este proceso es transparente para los clientes (aplicación web, móvil) y permite descomponer el sistema de forma gradual y segura, sin afectar la funcionalidad existente.
+   
